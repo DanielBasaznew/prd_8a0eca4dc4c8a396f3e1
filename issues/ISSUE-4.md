@@ -1,6 +1,6 @@
 # #4 Implement Special Return Rules: Incomplete Returns, Gifts, Kits, and Manual Escalations
 
-- State: open
+- State: closed (by the commit with the trailer "Issue: #4" that changes this line)
 - Order: halden-order-1
 - Run: 01a27e7c-21f0-77dd-b622-3f0d9af5342f
 - Requirements: R7, R8, R11, R12

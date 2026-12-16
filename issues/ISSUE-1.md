@@ -1,6 +1,6 @@
 # #1 Setup Server, Deliveries, Error Handling, and Basic Identification
 
-- State: open
+- State: closed (by the commit with the trailer "Issue: #1" that changes this line)
 - Order: halden-order-1
 - Run: 01a27e7c-21f0-77dd-b622-3f0d9af5342f
 - Requirements: FR-1, FR-5, FR-6, NFR-1, R9, SEC-1, SEC-2, SEC-3

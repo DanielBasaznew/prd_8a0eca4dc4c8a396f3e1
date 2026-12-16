@@ -1,6 +1,6 @@
 # #5 Implement Team Chat Approval Workflow for High-Value Refunds
 
-- State: open
+- State: closed (by the commit with the trailer "Issue: #5" that changes this line)
 - Order: halden-order-1
 - Run: 01a27e7c-21f0-77dd-b622-3f0d9af5342f
 - Requirements: FR-2, R10, C-1
